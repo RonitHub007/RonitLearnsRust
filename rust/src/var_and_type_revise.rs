@@ -71,11 +71,11 @@ pub fn var_and_type_revise() {
     println!("The value of t2 is: {:#?}", t2 + 23);
 
     // Overflow
-    let t3 = i32::MAX;
+    let t3 = i32::MAX - 1;
     println!("The value of t3 is: {:#?}", t3 + 1);
 
     // Underflow
-    let t4 = i32::MIN;
+    let t4 = i32::MIN + 1;
     println!("The value of t4 is: {:#?}", t4 - 1);
 
     // checked_add & wrapping_add
